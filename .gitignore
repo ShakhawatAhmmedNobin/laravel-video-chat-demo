@@ -12,3 +12,5 @@ yarn-error.log
 .env
 
 storage/
+public/build/
+.phpunit.result.cache

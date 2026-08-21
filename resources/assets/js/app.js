@@ -1,4 +1,3 @@
-
 /**
  * First we will load all of this project's JavaScript dependencies which
  * includes Vue and other libraries. It is a great starting point when
@@ -6,9 +5,6 @@
  */
 
 require('./bootstrap');
-
-import VueChatScroll from 'vue-chat-scroll'
-import VueTimeago from 'vue-timeago';
 
 window.Vue = require('vue');
 
@@ -18,19 +14,7 @@ window.Vue = require('vue');
  * or customize the JavaScript scaffolding to fit your unique needs.
  */
 
-Vue.use(VueChatScroll);
-Vue.component('example-component', require('./components/ExampleComponent.vue'));
-Vue.component('chat-room' , require('./components/laravel-video-chat/ChatRoom.vue'));
-Vue.component('group-chat-room', require('./components/laravel-video-chat/GroupChatRoom.vue'));
-Vue.component('video-section' , require('./components/laravel-video-chat/VideoSection.vue'));
-Vue.use(VueTimeago, {
-    name: 'timeago', // component name, `timeago` by default
-    locale: 'en-US',
-    locales: {
-        // you will need json-loader in webpack 1
-        'en-US': require('vue-timeago/locales/en-US.json')
-    }
-})
+Vue.component('example-component', require('./components/ExampleComponent.vue').default);
 
 const app = new Vue({
     el: '#app'
