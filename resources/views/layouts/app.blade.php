@@ -11,7 +11,7 @@
     <title>{{ config('app.name', 'Laravel') }}</title>
 
     <!-- Styles -->
-    <link href="{{ asset('css/app.css') }}" rel="stylesheet">
+    @vite(['resources/assets/sass/app.scss', 'resources/assets/js/app.js'])
 </head>
 <body>
     <div id="app">
@@ -75,8 +75,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="{{ asset('js/app.js') }}"></script>
 
-    <script src="//{{ Request::getHost() }}:6001/socket.io/socket.io.js"></script>
+
+
 </body>
 </html>
